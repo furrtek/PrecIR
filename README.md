@@ -9,7 +9,7 @@ Thanks to [@david4599](https://github.com/david4599) for infos about color tags.
 ## Hardware
 
 * ir_tx_serial: Simple DIY serial port transmitter, requires an USB-serial adapter.
-* esl_blaster: Compact USB transmitter/remote. Build it yourself or buy one from [furrtek.org](https://furrtek.org/shop/).
+* esl_blaster: Compact USB transmitter/remote. Build it yourself or buy one from [furrtek.org](https://furrtek.org/shop/) or [Lectronz](https://lectronz.com/products/esl-blaster).
 
 ## Tools
 
@@ -42,9 +42,7 @@ It's possible with an [overclocked Gameboy Color](https://youtu.be/WlDua4l27Do),
 
 ***Can this be ported to the Flipper Zero ?***
 
-Yes. However I have very little interest in doing free work for beggars who get excited by remotely opening Tesla charge ports.
-
-All the info you need is here. DIY :)
+It's done ! https://github.com/i12bp8/TagTinker
 
 ***Can I change the display of all ESLs in a store at once ?***
 
@@ -54,8 +52,9 @@ No. For two reasons:
 
 ***Is possession and use of such devices legal ?***
 
-There's no cracking, exploit, patent or copyright infrigement going on so IMO it's safe to assume this is perfectly legal. Just don't try changing price displays so you can get discounts, the price in the store's database obviously remains unchanged so you'll end up having to pay the correct price anyways.
+There's no cracking, exploit, patent or copyright infringement going on so IMO it's safe to assume this is perfectly legal. Just don't try changing price displays so you can get discounts, the price in the store's database obviously remains unchanged so you'll end up having to pay the correct price anyway.
 
 ***My tricolor-capable ESL shows red garbage after an image update***
-Transmit the image in tricolor mode. Transmitting black and white images to tricolor ESLs doesn't clear the red layer.
 
+Transmit the image in tricolor mode. Transmitting black and white images to tricolor ESLs doesn't clear the red layer.
+to pay the correct price anyway.
